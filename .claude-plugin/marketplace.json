@@ -1,0 +1,12 @@
+{
+  "name": "claude-themes",
+  "owner": { "name": "kyuhappy" },
+  "description": "Claude Code 데스크톱 앱용 테마 모음",
+  "plugins": [
+    {
+      "name": "shwim",
+      "source": "./plugins/shwim",
+      "description": "쉼: 눈이 편한 세이지 그레이 테마, 작업이 끝나면 화면 가장자리에 부드러운 빛으로 알려줍니다"
+    }
+  ]
+}
